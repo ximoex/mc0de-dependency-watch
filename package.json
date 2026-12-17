@@ -1,0 +1,40 @@
+{
+  "name": "mc0de-dependency-watch",
+  "version": "1.0.0",
+  "description": "Compare direct dependency declarations with local npm lock metadata.",
+  "author": "mC0de",
+  "homepage": "https://mc0de.com/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ximoex/mc0de-dependency-watch.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ximoex/mc0de-dependency-watch/issues"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "type": "commonjs",
+  "main": "mc0de-dependency-watch.cjs",
+  "bin": {
+    "mc0de-dependency-watch": "./mc0de-dependency-watch.cjs"
+  },
+  "scripts": {
+    "test": "node --test test.cjs"
+  },
+  "files": [
+    "mc0de-dependency-watch.cjs",
+    "README.md",
+    "LICENSE.txt"
+  ],
+  "keywords": [
+    "mc0de",
+    "cli",
+    "nodejs",
+    "developer-tools",
+    "dependency-watch",
+    "dependency",
+    "watch"
+  ]
+}
